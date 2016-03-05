@@ -9,6 +9,7 @@ Card Czar toestub Amazoni AWS arhitektuurile, kasutades selleks:
 * Javascript 
 * Jade 
 * Stylus
+* Socket.io
 
 ## Tehnoloogiad ja raamistikud:
 * MySQL
