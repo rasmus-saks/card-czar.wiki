@@ -1,26 +1,21 @@
 # Card Czar
 
 ## Keeled: 
+* HTML
 * Javascript 
 * Jade 
 * Stylus
 
-## Tehnoloogiad:
+## Tehnoloogiad ja raamistikud:
 * MySQL
+* Node.js
 * Express
 * Angular
-* Node.js
 * Bootstrap
+* Sequelize
 
-## Muud NPM moodulid:
-* Debug
-* Morgan
-* Connect-flash
-* Express-session
-* Compression
-* Nib
+## Muud olulisemad moodulid:
 * Passport
-* Lodash
 
 ## Meeskonnatöö jaotus: 
 
@@ -37,4 +32,4 @@ Elame ja töötame kõik samas kohas, seega pole klappiva aja leidmine mingi pro
 
 ## Projektiplaan:
 
-https://docs.google.com/spreadsheets/d/1oCHxBBbm2GFgRFluRkKS9S0pzoZl5HZONQdbLA4uiYE/edit#gid=0
+https://docs.google.com/spreadsheets/d/1oCHxBBbm2GFgRFluRkKS9S0pzoZl5HZONQdbLA4uiYE/edit?usp=sharing
