@@ -35,6 +35,6 @@ Tegeleme kõik eri asjadega ja seetõttu erinevad ülesanded.
 Elame ja töötame kõik samas kohas, seega pole klappiva aja leidmine mingi probleem.
 
 
-Projektiplaan:
+## Projektiplaan:
 
 https://docs.google.com/spreadsheets/d/1oCHxBBbm2GFgRFluRkKS9S0pzoZl5HZONQdbLA4uiYE/edit#gid=0
