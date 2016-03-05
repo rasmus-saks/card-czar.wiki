@@ -1,5 +1,9 @@
 # Card Czar
 
+Card Czar toestub Amazoni AWS arhitektuurile, kasutades selleks:
+* Elastic Beanstalk (EC2 ja RDS) - veebiserver ja andmebaasiserver
+* S3 - _deploy_tud koodi hoidla
+
 ## Keeled: 
 * HTML
 * Javascript 
@@ -13,6 +17,7 @@
 * Angular
 * Bootstrap
 * Sequelize
+* socket.io
 
 ## Muud olulisemad moodulid:
 * Passport
