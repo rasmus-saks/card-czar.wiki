@@ -1,6 +1,6 @@
 # Card Czar
 
-Card Czar toestub Amazoni AWS arhitektuurile, kasutades selleks:
+Card Czar toetub Amazoni AWS arhitektuurile, kasutades selleks:
 * Elastic Beanstalk (EC2 ja RDS) - veebiserver ja andmebaasiserver
 * S3 - deploytud koodi hoidla
 
