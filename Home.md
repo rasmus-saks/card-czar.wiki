@@ -1,5 +1,9 @@
 # Card Czar
 
+## Esitatud etappide vikilehed
+* [3. Etapp](https://github.com/rasmussaks/card-czar/wiki/3.-Etapp)
+
+## Arhitektuur
 Card Czar toetub Amazoni AWS arhitektuurile, kasutades selleks:
 * Elastic Beanstalk (EC2 ja RDS) - veebiserver ja andmebaasiserver
 * S3 - deploytud koodi hoidla
@@ -29,7 +33,7 @@ Janek Timmas, meeskonna juht, copywriter
 
 Al William Tammsaar, disainer ja front-end arendus
 
-Rasmus Saks, back-end arendus ja arhiterktuur
+Rasmus Saks, back-end arendus ja arhitektuur
 
 Tegeleme kõik eri asjadega ja seetõttu erinevad ülesanded. 
 
@@ -39,3 +43,5 @@ Elame ja töötame kõik samas kohas, seega pole klappiva aja leidmine mingi pro
 ## Projektiplaan:
 
 https://docs.google.com/spreadsheets/d/1oCHxBBbm2GFgRFluRkKS9S0pzoZl5HZONQdbLA4uiYE/edit?usp=sharing
+
+Kasutame ka Github issue trackerit - https://github.com/rasmussaks/card-czar/issues
