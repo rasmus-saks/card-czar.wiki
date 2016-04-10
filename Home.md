@@ -2,6 +2,7 @@
 
 ## Esitatud etappide vikilehed
 * [3. Etapp](https://github.com/rasmussaks/card-czar/wiki/3.-Etapp)
+* [4. Etapp](https://github.com/rasmussaks/card-czar/wiki/4.-etapp)
 
 ## Arhitektuur
 Card Czar toetub Amazoni AWS arhitektuurile, kasutades selleks:
